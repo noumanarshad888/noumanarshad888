@@ -1,13 +1,17 @@
 <!-- Tokyo Night Developer Profile Skin -->
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:3b4261&height=200&section=header&text=Rana%20Nouman%20Arshad&fontSize=44&fontColor=70a5fd&fontAlignY=38&desc=Frontend%20%26%20Full-Stack%20Engineer%20%E2%80%A2%20React%20%7C%20TypeScript%20%7C%20Flutter&descAlignY=58&descSize=18&descColor=a9b1d6" width="100%" alt="Header Banner" />
+  <p align="center">
+    <img src="./assets/header.svg" width="100%" alt="Rana Nouman Arshad — Frontend & Full-Stack Engineer" />
+  </p>
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=38BDAE&center=true&vCenter=true&width=720&lines=Building+fast%2C+data-dense+React+%26+TypeScript+apps;Performance+%E2%80%A2+Virtualization+%E2%80%A2+OSRM+%26+TSP+Routing;Multi-Tenant+SaaS+with+Flutter+%26+Firebase;1%2C440%2B+commits+across+production+%26+personal+systems" alt="Typing SVG" />
-  </a>
+  <p align="center">
+    <a href="https://git.io/typing-svg">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=38BDAE&center=true&vCenter=true&width=760&lines=Building+fast%2C+data-dense+React+%26+TypeScript+apps;Performance+%E2%80%A2+Virtualization+%E2%80%A2+OSRM+%26+TSP+Routing;Multi-Tenant+SaaS+with+Flutter+%26+Firebase;1%2C440%2B+commits+across+production+%26+personal+systems" alt="Typing SVG" />
+    </a>
+  </p>
 
-  <p>
+  <p align="center">
     <a href="https://www.linkedin.com/in/rana-nouman-arshad-0bab9a220/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
@@ -137,5 +141,5 @@ const engineer = {
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:3b4261&height=110&section=footer" width="100%" alt="Footer Banner" />
+  <img src="./assets/footer.svg" width="100%" alt="Footer Banner" />
 </div>
